@@ -1,0 +1,2 @@
+# python-fastapi-cicd-github-actions-docker-azure-container-apps-
+A production-ready Python FastAPI microservice showcasing modern DevOps. It features Docker containerization and an automated CI/CD pipeline via GitHub Actions. Each push automatically triggers testing, building, and deployment to Azure Container Apps, providing a serverless, scalable, and highly available API backend infrastructure.
